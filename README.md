@@ -16,31 +16,3 @@ Get latitude, longitude and altitude from GPS satellites without an internet con
 ## Disclaimer
 
 GPS readings may differ from the actual location and altitude. All values are for reference only.
-
-## Install
-
-Download `whereami.ipa` from [Releases](https://github.com/Huangrant2020-Tech/Where-am-I/releases) and install it with AppSync or an iOS 6 installer. Alternatively install the `.deb` package with Cydia / `dpkg -i`.
-
-Tap **Refresh** to get a satellite fix. Allow location access on first launch.
-
-## Build
-
-Requires Ubuntu with Theos, iPhoneOS9.3.sdk, clang-18 and real ld64 (cctools-port):
-
-```bash
-bash build.sh
-```
-
-`build.sh` syncs the sources to `~/projects/WhereAmI`, builds the armv7 iOS 6 app, and outputs `whereami.ipa` and the `.deb` package.
-
-## Info
-
-| Item | Value |
-| --- | --- |
-| Display name | 我在哪 / Where am I |
-| Bundle ID | `huangrant2020.apps.whereami` |
-| Executable | `whereami` |
-| Version | 1.0 |
-| Minimum OS | iOS 6.0 |
-| Architecture | armv7 |
-| Author | Huangrant2020 |
