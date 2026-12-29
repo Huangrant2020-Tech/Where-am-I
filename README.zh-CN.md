@@ -13,6 +13,10 @@ iOS 6 离线卫星定位应用，无需联网即可获取当前经纬度与海�
 - 跟随设备系统语言：简体中文、繁體中文、English、日本語、한국어、Français、Deutsch、Español、Русский、Italiano、Português
 - 使用 Theos 在 Linux 下编译，不需要 Xcode / macOS
 
+## 免责声明
+
+获取的数据与实际位置、海拔可能存在偏差，数值仅供参考。
+
 ## 安装
 
 从 [Releases](https://github.com/Huangrant2020-Tech/Where-am-I/releases) 下载 `whereami.ipa`，用 AppSync 或 iOS 6 安装工具安装；也可以下载 `.deb` 通过 Cydia / `dpkg -i` 安装。
