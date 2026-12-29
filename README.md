@@ -13,6 +13,10 @@ Get latitude, longitude and altitude from GPS satellites without an internet con
 - Follows device language: English, 简体中文, 繁體中文, 日本語, 한국어, Français, Deutsch, Español, Русский, Italiano, Português
 - Built with Theos on Linux, no Xcode or macOS required
 
+## Disclaimer
+
+GPS readings may differ from the actual location and altitude. All values are for reference only.
+
 ## Install
 
 Download `whereami.ipa` from [Releases](https://github.com/Huangrant2020-Tech/Where-am-I/releases) and install it with AppSync or an iOS 6 installer. Alternatively install the `.deb` package with Cydia / `dpkg -i`.
