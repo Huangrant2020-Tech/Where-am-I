@@ -1,0 +1,10 @@
+"Title" = "Où suis-je ?";
+"Latitude" = "Latitude";
+"Longitude" = "Longitude";
+"Altitude" = "Altitude";
+"Refresh" = "Actualiser";
+"Locating" = "Localisation...";
+"ServiceOff" = "Services de localisation désactivés";
+"Denied" = "Accès à la localisation refusé";
+"Failed" = "Échec %d";
+"OK" = "OK";

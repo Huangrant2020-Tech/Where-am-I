@@ -1,0 +1,10 @@
+"Title" = "現在地";
+"Latitude" = "緯度";
+"Longitude" = "経度";
+"Altitude" = "標高";
+"Refresh" = "更新";
+"Locating" = "測位中";
+"ServiceOff" = "位置情報サービスがオフ";
+"Denied" = "位置情報の使用が拒否されています";
+"Failed" = "測位失敗 %d";
+"OK" = "OK";

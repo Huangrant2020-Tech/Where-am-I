@@ -1,0 +1,10 @@
+"Title" = "내 위치";
+"Latitude" = "위도";
+"Longitude" = "경도";
+"Altitude" = "고도";
+"Refresh" = "새로고침";
+"Locating" = "위치 확인 중";
+"ServiceOff" = "위치 서비스 꺼짐";
+"Denied" = "위치 권한 거부됨";
+"Failed" = "위치 실패 %d";
+"OK" = "확인";

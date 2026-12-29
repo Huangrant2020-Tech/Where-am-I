@@ -1,0 +1,10 @@
+"Title" = "我在哪";
+"Latitude" = "纬度";
+"Longitude" = "经度";
+"Altitude" = "海拔";
+"Refresh" = "刷新";
+"Locating" = "定位中";
+"ServiceOff" = "定位服务已关闭";
+"Denied" = "定位权限已拒绝";
+"Failed" = "定位失败 %d";
+"OK" = "好";

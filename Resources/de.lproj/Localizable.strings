@@ -1,0 +1,10 @@
+"Title" = "Wo bin ich?";
+"Latitude" = "Breitengrad";
+"Longitude" = "Längengrad";
+"Altitude" = "Höhe";
+"Refresh" = "Aktualisieren";
+"Locating" = "Ortung...";
+"ServiceOff" = "Ortungsdienst aus";
+"Denied" = "Zugriff verweigert";
+"Failed" = "Ortung fehlgeschlagen %d";
+"OK" = "OK";

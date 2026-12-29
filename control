@@ -1,0 +1,8 @@
+Package: huangrant2020.apps.whereami
+Name: Where am I
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Get latitude, longitude and altitude from GPS
+Maintainer: Huangrant2020
+Author: Huangrant2020
+Section: Applications

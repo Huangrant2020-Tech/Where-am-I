@@ -1,0 +1,10 @@
+"Title" = "Где я?";
+"Latitude" = "Широта";
+"Longitude" = "Долгота";
+"Altitude" = "Высота";
+"Refresh" = "Обновить";
+"Locating" = "Поиск...";
+"ServiceOff" = "Служба выключена";
+"Denied" = "Доступ запрещён";
+"Failed" = "Ошибка %d";
+"OK" = "ОК";

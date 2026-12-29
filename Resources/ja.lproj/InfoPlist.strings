@@ -1,0 +1,2 @@
+"CFBundleDisplayName" = "現在地";
+"NSLocationUsageDescription" = "衛星の緯度・経度・標高を取得します";
