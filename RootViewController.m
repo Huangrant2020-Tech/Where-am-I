@@ -46,8 +46,16 @@ static UILabel *GPSLabel(CGRect frame, CGFloat size, BOOL bold)
         y += 72;
     }
 
+    UILabel *disclaimer = GPSLabel(CGRectMake(16, h - 46, w - 32, 36), 11, NO);
+    disclaimer.text = NSLocalizedString(@"Disclaimer", nil);
+    disclaimer.textAlignment = NSTextAlignmentCenter;
+    disclaimer.numberOfLines = 0;
+    disclaimer.adjustsFontSizeToFitWidth = YES;
+    disclaimer.minimumFontSize = 9.0;
+    [self.view addSubview:disclaimer];
+
     _refreshButton = [UIButton buttonWithType:UIButtonTypeCustom];
-    _refreshButton.frame = CGRectMake((w - 160) / 2, h - 70, 160, 44);
+    _refreshButton.frame = CGRectMake((w - 160) / 2, h - 100, 160, 44);
     _refreshButton.backgroundColor = [UIColor clearColor];
     _refreshButton.layer.borderWidth = 1.0;
     _refreshButton.layer.borderColor = [UIColor whiteColor].CGColor;
